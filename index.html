@@ -1,0 +1,573 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Edu Platform</title>
+
+    <!-- Tailwind CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        primary: "#5B2D8B",
+                        secondary: "#F5F3FA",
+                        accent: "#FF8A00",
+                        muted: "#6B7280"
+                    }
+                }
+            }
+        }
+    </script>
+</head>
+
+<body class="bg-secondary text-gray-900">
+
+    <!-- ================= HEADER ================= -->
+     
+    <header class="max-w-7xl mx-auto px-6 py-6 flex items-center justify-between  ">
+        
+        <div class="flex items-center gap-2">
+            <img src="/assets/logo.png" alt="Logo" class="h-8" />
+            <span class="font-bold text-lg">Book Store</span>
+        </div>
+
+        <nav class="hidden md:flex gap-8 text-sm font-medium">
+            <a href="#" class="hover:text-primary">Home</a>
+            <a href="#" class="hover:text-primary">About</a>
+            <a href="#" class="hover:text-primary">Courses</a>
+            <a href="#" class="hover:text-primary">Contact</a>
+        </nav>
+
+        <button class="bg-primary text-white px-6 py-2 rounded-full text-sm font-semibold">
+            Sign In
+        </button>
+    </header>
+
+    <!-- ================= HERO ================= -->
+    <section class="max-w-7xl mx-auto px-6 py-20 grid md:grid-cols-2 gap-16 items-center">
+        <div>
+            <h1 class="text-4xl md:text-5xl font-extrabold leading-tight">
+                The <span class="text-orange-500">Smart</span><br />
+                Choice For <span class="text-orange-500">Future</span>
+            </h1>
+
+            <p class="text-muted mt-6 max-w-lg">
+                Elevate your skills with the best online courses and certification programs.
+            </p>
+
+            <div class="mt-8 flex gap-4">
+                <input type="text" placeholder="Search courses"
+                    class="w-full max-w-xs px-5 py-3 rounded-full border outline-none" />
+                <button class="bg-primary text-white px-8 py-3 rounded-full font-semibold">
+                    Continue
+                </button>
+            </div>
+        </div>
+
+        <div class="relative">
+            <img src="/assets/illustration/OBJECTS.svg" alt="Hero Illustration" class="w-full" />
+        </div>
+    </section>
+
+    <!-- ================= FEATURES ================= -->
+    <section class="max-w-7xl mx-auto px-6">
+        <div class="bg-primary rounded-3xl p-10 grid md:grid-cols-3 gap-8 text-white">
+
+            <div class="flex gap-4 items-start">
+                <img src="/assets/icon/online-test 1.png" class="h-10" />
+                <div>
+                    <h4 class="font-semibold">Learn The Latest Skills</h4>
+                    <p class="text-sm opacity-80 mt-1">Updated and industry relevant courses</p>
+                </div>
+            </div>
+
+            <div class="flex gap-4 items-start">
+                <img src="/assets/icon/online-test 1 (1).png" class="h-10" />
+                <div>
+                    <h4 class="font-semibold">Get Ready For Career</h4>
+                    <p class="text-sm opacity-80 mt-1">Job-focused learning paths</p>
+                </div>
+            </div>
+
+            <div class="flex gap-4 items-start">
+                <img src="/assets/icon/online-test 1 (1).png" class="h-10" />
+                <div>
+                    <h4 class="font-semibold">Earn a Certificate</h4>
+                    <p class="text-sm opacity-80 mt-1">Shareable professional certificates</p>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- ================= TRACKS ================= -->
+    <section class="relative mx-auto px-6 py-24">
+        <h2 class="text-3xl font-bold text-center">Our Tracks</h2>
+        <p class="text-center text-gray-400 mt-2">
+            Lorem Ipsum is simply dummy text of the printing.
+        </p>
+<!-- Decorative elements -->
+<img src="./assets/sprites/casual-life-3d-idea-lamp 1.png" class="absolute top-10 left-10 w-20 opacity-80 hidden md:block" alt="" />
+
+<img src="./assets/sprites/Group.svg"
+    class="absolute top-16 right-24 w-16 hidden lg:block" alt="" />
+
+        <div class="grid md:grid-cols-3 gap-10 mt-16">
+
+            <!-- Course Card -->
+            <div class="bg-white rounded-2xl shadow-lg p-4">
+                <img src="/assets/images/little-girl-participating-online-classes 1.png"
+                    class="rounded-xl w-full h-52 object-cover" />
+
+                <div class="flex items-center justify-between mt-4 ">
+                    <span class="text-sm text-gray-400">UI/UX Design</span>
+                    <div class="flex text-orange-400 text-sm">
+                        ★★★★★
+                    </div>
+                </div>
+
+                <h3 class="font-semibold text-lg mt-1">
+                    UI/UX Design for Beginners
+                </h3>
+
+                <p class="text-orange-500 font-semibold mt-2">$98</p>
+
+                <hr class="my-4" />
+
+                <div class="flex items-center justify-between text-xs text-gray-400">
+                    <div class="flex items-center gap-1">
+                        <img src="/assets/duration.png" class="w-4" />
+                        <span>22hr 30min</span>
+                    </div>
+
+                    <div class="flex items-center gap-1">
+                        <img src="/assets/cam-recorder.png" class="w-4" />
+                        <span>34 Courses</span>
+                    </div>
+
+                    <div class="flex items-center gap-1">
+                        <img src="/assets/download.png" class="w-4" />
+                        <span>250 Sales</span>
+                    </div>
+                </div>
+
+                <button
+                    class="mt-6 w-full bg-orange-500 hover:bg-orange-600 text-white py-2 rounded-full text-sm font-semibold">
+                    Join Course
+                </button>
+            </div>
+
+            <!-- Duplicate card 2 & 3 with different images -->
+
+            <div class="bg-white rounded-2xl shadow-lg p-4">
+                <img src="/assets/images/image 7.png" class="rounded-xl w-full h-52 object-cover" />
+
+                <div class="flex items-center justify-between mt-4">
+                    <span class="text-sm text-gray-400">UI/UX Design</span>
+                    <div class="flex text-orange-400 text-sm">
+                        ★★★★ <span class="flex text-orange-400 opacity-40 text-sm"> ★</span>
+                    </div>
+                </div>
+
+                <h3 class="font-semibold text-lg mt-1">
+                    UI/UX Design for Beginners
+                </h3>
+
+                <p class="text-orange-500 font-semibold mt-2">$98</p>
+
+                <hr class="my-4" />
+
+                <div class=" relative flex items-center justify-between text-xs text-gray-400">
+                    <div class="flex items-center gap-1">
+                        <img src="/assets/duration.png" class="w-4" />
+                        <span>22hr 30min</span>
+                    </div>
+
+                    <div class="flex items-center gap-1">
+                        <img src="/assets/cam-recorder.png" class="w-4" />
+                        <span>34 Courses</span>
+                    </div>
+
+                    <div class="flex items-center gap-1">
+                        <img src="/assets/download.png" class="w-4" />
+                        <span>250 Sales</span>
+                    </div>
+                </div>
+
+                <button
+                    class=" mt-6 w-full bg-orange-500 hover:bg-orange-600 text-white py-2 rounded-full text-sm font-semibold">
+                    Join Course
+                </button>
+            </div>
+
+            <div class="bg-white rounded-2xl shadow-lg p-4">
+                <img src="/assets/images/image 6.png" class="rounded-xl w-full h-52 object-cover" />
+
+                <div class="flex items-center justify-between mt-4">
+                    <span class="text-sm text-gray-400">UI/UX Design</span>
+                    <div class="flex text-orange-400 text-sm">
+                        ★★★★<span class="flex text-orange-400 opacity-40 text-sm"> ★</span>
+                    </div>
+                </div>
+
+                <h3 class="font-semibold text-lg mt-1">
+                    UI/UX Design for Beginners
+                </h3>
+
+                <p class="text-orange-500 font-semibold mt-2">$98</p>
+
+                <hr class="my-4" />
+
+                <div class="flex items-center justify-between text-xs text-gray-400">
+                    <div class="flex items-center gap-1">
+                        <img src="/assets/duration.png" class="w-4" />
+                        <span>22hr 30min</span>
+                    </div>
+
+                    <div class="flex items-center gap-1">
+                        <img src="/assets/cam-recorder.png" class="w-4" />
+                        <span>34 Courses</span>
+                    </div>
+
+                    <div class="flex items-center gap-1">
+                        <img src="/assets/download.png" class="w-4" />
+                        <span>250 Sales</span>
+                    </div>
+                </div>
+
+                <button
+                    class="mt-6 w-full bg-orange-500 hover:bg-orange-600 text-white py-2 rounded-full text-sm font-semibold">
+                    Join Course
+                </button>
+            </div>
+        </div>
+    </section>
+
+
+    <!-- ================= PREMIUM LEARNING EXPERIENCE ================= -->
+    <section class="overflow-hidden bg-yellow-100 bg-opacity-50 py-28  h-[400px] bg-contain bg-center bg-no-repeat"
+  style="background-image: url('assets/bg/Group\ 327.png');">
+        <div class="max-w-7xl mx-auto px-6 grid md:grid-cols-2 gap-16 items-center">
+
+            <!-- LEFT: IMAGE AREA -->
+            <div class="relative">
+                <!-- Decorative background shape -->
+                <img src="/assets/premium-bg-shape.png" alt="" class="absolute -top-12 -left-12 w-96 opacity-90" />
+
+                <!-- Main illustration -->
+                <img src="/assets/illustration/OBJECTS.svg" alt="Premium Learning Experience"
+                    class="relative w-full max-w-md mx-auto" />
+            </div>
+
+            <!-- RIGHT: CONTENT -->
+            <div>
+                <h1 class="text-3xl font-bold mb-6">
+                    Premium <br />
+                    <span class="text-orange-500">Learning</span> Experience
+                </h1>
+
+                <div class="space-y-5">
+
+                    <!-- Feature -->
+                    <div class="flex items-start gap-4">
+                        <div class="w-10 h-10 flex items-center justify-center rounded-full bg-purple-100">
+                            <img src="/assets/icon/jigsaw 1.png" class="w-5" />
+                        </div>
+
+                        <div>
+                            <h4 class="font-semibold">Easily Accessible</h4>
+                            <p class="text-sm text-gray-400">
+                                Learning will feel very comfortable with Courslab.
+                            </p>
+                        </div>
+                    </div>
+
+                    <!-- Feature -->
+                    <div class="flex items-start gap-4">
+                        <div class="w-10 h-10 flex items-center justify-center rounded-full bg-orange-100">
+                            <img src="/assets/icon/hearts 1.png" class="w-5" />
+                        </div>
+
+                        <div>
+                            <h4 class="font-semibold">Fun Learning Experience</h4>
+                            <p class="text-sm text-gray-400">
+                                Interactive and flexible learning modules.
+                            </p>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- ================= TESTIMONIALS ================= -->
+    <section class="relative max-w-6xl mx-auto px-6 pt-24 text-center">
+    
+        <!-- Section title -->
+        <h2 class="text-3xl font-bold text-gray-900 mb-2">
+            What Student’s Say
+        </h2>
+        <p class="text-sm text-gray-500 mb-14">
+            Lorem Ipsum is simply dummy text of the printing.
+        </p>
+    
+        <!-- Cards -->
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+    
+            <!-- Card -->
+            <div class="bg-white rounded-xl shadow-lg px-6 py-8 text-left">
+                <p class="text-sm text-gray-500 leading-relaxed mb-6">
+                    “Teachings of the great explore of truth, the master-builder of human happiness.
+                    no one rejects, dislikes, or avoids pleasure itself, pleasure itself”
+                </p>
+                <div class="flex items-center gap-3">
+                    <img src="https://i.pravatar.cc/40?img=1" class="w-10 h-10 rounded-full" />
+                    <div>
+                        <p class="text-sm font-semibold text-gray-800">Finlay Kirk</p>
+                        <p class="text-xs text-gray-400">Web Developer</p>
+                    </div>
+                </div>
+            </div>
+    
+            <!-- Card -->
+            <div class="bg-white rounded-xl shadow-lg px-6 py-8 text-left">
+                <p class="text-sm text-gray-500 leading-relaxed mb-6">
+                    “Complete account of the system and expound the actual contrary to popular belief,
+                    Lorem Ipsum is not simply random text. It has roots”
+                </p>
+                <div class="flex items-center gap-3">
+                    <img src="https://i.pravatar.cc/40?img=2" class="w-10 h-10 rounded-full" />
+                    <div>
+                        <p class="text-sm font-semibold text-gray-800">Dannette P. Cervantes</p>
+                        <p class="text-xs text-gray-400">Web Design</p>
+                    </div>
+                </div>
+            </div>
+    
+            <!-- Card -->
+            <div class="bg-white rounded-xl shadow-lg px-6 py-8 text-left">
+                <p class="text-sm text-gray-500 leading-relaxed mb-6">
+                    “There are many variations of passages of Lorem Ipsum available,
+                    but the majority have suffered alteration in some form, by injected humour”
+                </p>
+                <div class="flex items-center gap-3">
+                    <img src="https://i.pravatar.cc/40?img=3" class="w-10 h-10 rounded-full" />
+                    <div>
+                        <p class="text-sm font-semibold text-gray-800">Clara R. Altman</p>
+                        <p class="text-xs text-gray-400">UI/UX Design</p>
+                    </div>
+                </div>
+            </div>
+    
+        </div>
+    </section>
+
+<!-- ================= OUT TRACK================= -->
+        <section class=" max-w-7xl mx-auto px-6 py-24 relative">
+            <!-- Decorative elements -->
+            <img src="./assets/sprites/Group.png" class="absolute top-10 left-10 w-20 opacity-80 hidden md:block" alt="" />
+            <img src="./assets/sprites/casual-life-3d-orange-planet-with-disk 1.png" class="absolute top-16 right-24 w-16 hidden lg:block" alt="" />
+
+        <!-- Slider dots -->
+        <div class="flex justify-center gap-2 mb-6">
+            <span class="w-6 h-2 bg-purple-700 rounded-full"></span>
+            <span class="w-2 h-2 bg-gray-300 rounded-full"></span>
+            <span class="w-2 h-2 bg-gray-300 rounded-full"></span>
+        </div>
+
+        <h2 class="text-3xl font-bold text-center">Our Tracks</h2>
+        <p class="text-center text-gray-400 mt-2">
+            Lorem Ipsum is simply dummy text of the printing.
+        </p>
+
+        <div class="grid md:grid-cols-3 gap-10 mt-16">
+
+            <!-- Instructor Card -->
+            <div class="bg-white rounded-2xl shadow-lg p-6">
+                <img src="/assets/images/elegant-young-teacher-with-brunette-hair-stylish-light-shirt-black-striped-suit-glasses-holding-writings-pen-giving-lecture 1.png"
+                    class="rounded-xl w-full h-52 object-cover" />
+
+                <h3 class="font-semibold text-lg mt-4">
+                    Matthew E. McNatt
+                </h3>
+                <p class="text-sm text-gray-400">
+                    Professor @George Brown College
+                </p>
+
+                <p class="text-sm text-gray-400 mt-3 leading-relaxed">
+                    Ut enim ad minim veniam, quis nost exercitation
+                    ullamco laboris nisi ut aliquip ex commodo.
+                </p>
+
+                <div class="flex items-center justify-between mt-4">
+                    <span class="text-orange-500 text-sm font-semibold">
+                        Engineering physics
+                    </span>
+
+                    <div class="flex gap-3">
+                        <img src="/assets/instagram.png" class="w-4 cursor-pointer" />
+                        <img src="/assets/linkedin.png" class="w-4 cursor-pointer" />
+                    </div>
+                </div>
+            </div>
+
+            <!-- Instructor Card 2 -->
+            <div class="bg-white rounded-2xl shadow-lg p-6">
+                <img src="/assets/images/image 6 (1).png" class="rounded-xl w-full h-52 object-cover" />
+                <h3 class="font-semibold text-lg mt-4">Tracy D. Wright</h3>
+                <p class="text-sm text-gray-400">Professor @George Brown College</p>
+                <p class="text-sm text-gray-400 mt-3">
+                    Ut enim ad minim veniam, quis nost exercitation
+                    ullamco laboris nisi ut aliquip ex commodo.
+                </p>
+
+                <div class="flex items-center justify-between mt-4">
+                    <span class="text-orange-500 text-sm font-semibold">
+                        Engineering physics
+                    </span>
+                    <div class="flex gap-3">
+                        <img src="/assets/instagram.png" class="w-4" />
+                        <img src="/assets/linkedin.png" class="w-4" />
+                    </div>
+                </div>
+            </div>
+
+            <!-- Instructor Card 3 -->
+            <div class="bg-white rounded-2xl shadow-lg p-6">
+                <img src="/assets/images/portrait-female-teacher-white 1.png"
+                    class="rounded-xl w-full h-52 object-cover" />
+                <h3 class="font-semibold text-lg mt-4">Cynthia A. Nelson</h3>
+                <p class="text-sm text-gray-400">Professor @George Brown College</p>
+                <p class="text-sm text-gray-400 mt-3">
+                    Ut enim ad minim veniam, quis nost exercitation
+                    ullamco laboris nisi ut aliquip ex commodo.
+                </p>
+
+                <div class="flex items-center justify-between mt-4">
+                    <span class="text-orange-500 text-sm font-semibold">
+                        Engineering physics
+                    </span>
+                    <div class="flex gap-3">
+                        <img src="/assets/instagram.png" class="w-4" />
+                        <img src="/assets/linkedin.png" class="w-4" />
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    
+    <!-- Newsletter Section -->
+    <section class="relative max-w-6xl mx-auto mt-16 px-6">
+        <div
+            class="bg-gradient-to-r from-[#4b1f5f] to-[#5a2b73] rounded-2xl py-14 px-6 text-center text-white relative overflow-hidden">
+    
+            <!-- Decorative circles -->
+            <div class="absolute top-6 left-6 w-24 h-24 border border-white/20 rounded-full"></div>
+            <div class="absolute top-0 right-10 w-32 h-32 border border-white/20 rounded-full"></div>
+    
+            <!-- Arrow -->
+            <img src="./assets/sprites/Group.png" class="absolute bottom-8 left-10 rotate-12 w-20 opacity-80 hidden md:block"/>
+               
+            <!-- Light bulb -->
+            <img src="./assets/sprites/casual-life-3d-idea-lamp 2.png" class="absolute bottom-10 right-12 w-20 opacity-80 hidden md:block"/>
+               
+            <h2 class="text-3xl font-semibold mb-2">
+                Subscribe to our newsletter
+            </h2>
+            <p class="text-sm text-white/70 mb-8">
+                Lorem Ipsum is simply dummy text of the printing.
+            </p>
+    
+            <!-- Input -->
+            <div class="flex justify-center">
+                <div class="flex bg-white rounded-full overflow-hidden w-full max-w-md">
+                    <input type="email" placeholder="Email Address"
+                        class="flex-1 px-5 py-3 text-sm text-gray-700 focus:outline-none" />
+                    <button class="bg-orange-500 hover:bg-orange-600 text-white px-8 text-sm font-medium">
+                        Send
+                    </button>
+                </div>
+            </div>
+        </div>
+    </section>
+    
+    <!-- Footer -->
+    <footer class="max-w-6xl mx-auto mt-20 px-6 pb-10">
+        <div class="grid grid-cols-1 md:grid-cols-5 gap-10 text-sm text-gray-600">
+    
+            <!-- Logo / About -->
+            <div>
+                <div class="flex items-center gap-2 mb-4">
+                <img src="/assets/logo.png" alt="Logo" class="h-8" />
+                    <span class="font-semibold text-gray-800">Book Store</span>
+                </div>
+                <p class="text-gray-500 leading-relaxed">
+                    Lorem Ipsum is simply dummy text of the printing and typesetting industry.
+                    Lorem Ipsum has been the industry's standard dummy a type specimen book.
+                </p>
+            </div>
+    
+            <!-- Company -->
+            <div>
+                <h4 class="font-semibold text-gray-800 mb-4">Company</h4>
+                <ul class="space-y-2">
+                    <li>About Us</li>
+                    <li>How it work?</li>
+                    <li>Populer Course</li>
+                    <li>Service</li>
+                </ul>
+            </div>
+    
+            <!-- Courses -->
+            <div>
+                <h4 class="font-semibold text-gray-800 mb-4">Courses</h4>
+                <ul class="space-y-2">
+                    <li>Categories</li>
+                    <li>Offline Course</li>
+                    <li>Video Course</li>
+                </ul>
+            </div>
+    
+            <!-- Support -->
+            <div>
+                <h4 class="font-semibold text-gray-800 mb-4">Support</h4>
+                <ul class="space-y-2">
+                    <li>FAQ</li>
+                    <li>Help Center</li>
+                    <li>Career</li>
+                    <li>Privacy</li>
+                </ul>
+            </div>
+    
+            <!-- Contact -->
+            <div>
+                <h4 class="font-semibold text-gray-800 mb-4">Contact Info</h4>
+                <ul class="space-y-2">
+                    <li>+913-705-3875</li>
+                    <li>Elizabeth@jourrapide.com</li>
+                    <li>
+                        4808 Skinner Hollow Road<br />
+                        Days Creek, OR 97429
+                    </li>
+                </ul>
+            </div>
+        </div>
+    
+        <!-- Footer bottom -->
+        <div class="border-t border-gray-200 mt-10 pt-6 text-center text-xs text-gray-500">
+            BookStore All Right Reserved, 2022
+        </div>
+    </footer>
+
+</body>
+
+</html>
